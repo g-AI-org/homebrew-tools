@@ -10,7 +10,7 @@ cask "trackpad-viz" do
 
     url "https://github.com/g-AI-org/trackpad-viz/releases/download/v#{version}/trackpad-viz-v#{version}-macos-universal.zip"
 
-    depends_on macos: ">= :ventura"
+    depends_on macos: :ventura
 
     app "Trackpad Viz.app"
     binary "#{appdir}/Trackpad Viz.app/Contents/MacOS/trackpad-viz"
